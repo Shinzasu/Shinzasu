@@ -1,6 +1,6 @@
 # Hi, I’m Barış.
 
-I go by **Shinzasu** online. I’m applying to study computer science, and I like exploring how people interact with 3D spaces in a browser. My interest in photography and video editing shows up in the way I frame a scene and time a camera move.
+I go by **Shinzasu** online. I’m applying to study **Computer Science / Data Science**. I like exploring how people interact with 3D spaces in a browser. My interest in photography and video editing shows up in the way I frame a scene and time a camera move.
 
 ## [My interactive desk ↗](https://www.shinzasu.com/)
 
